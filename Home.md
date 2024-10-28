@@ -5,7 +5,7 @@ for example
 save("Pi", 3.14)
 ```
 
-## load()
+### load()
 Needs a single argument, Name. It will find the variable in the save file then return it. You can use it like
 ```python
 loadedData = load("Pi")
