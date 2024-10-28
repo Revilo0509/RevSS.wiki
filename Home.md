@@ -1,3 +1,4 @@
+## Basic Functions
 ### save(adress,data)
 Needs two arguments Name and data. It is the same as a normal variable you give it a name and then assign it data. For example
 ```python
@@ -10,14 +11,18 @@ Needs a single argument, Name. It will find the variable in the save file then r
 loadedData = load("Pi")
 ```
 
-### listVariables()
-Prints and returns all stored variables.
-
 ### remove(name):
 Removes a specified variable. For example
 ```python
 remove("Very Good Variable Name")
 ```
+
+## misc functions
+
+### listVariables()
+Prints and returns all stored variables.
+
+## DANGER FUNCTIONS
 
 ### clearAllVariables()
 WARNING USE WITH CAUTION, REMOVES ALL STORED VARIABLES
